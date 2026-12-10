@@ -729,6 +729,15 @@
     "uid": "933-2027-03-12"
   },
   {
+    "title": "Spring Book Fair",
+    "description": "",
+    "location": "",
+    "start": "2027-03-15",
+    "end": "2027-03-15",
+    "allDay": true,
+    "uid": "1017-2027-03-15"
+  },
+  {
     "title": "MMA",
     "description": "",
     "location": "",
@@ -736,6 +745,15 @@
     "end": "2027-03-15T14:30:00Z",
     "allDay": false,
     "uid": "935-2027-03-15"
+  },
+  {
+    "title": "Spring Book Fair",
+    "description": "",
+    "location": "",
+    "start": "2027-03-16",
+    "end": "2027-03-16",
+    "allDay": true,
+    "uid": "1017-2027-03-16"
   },
   {
     "title": "Readathon",
@@ -747,6 +765,15 @@
     "uid": "934-2027-03-16"
   },
   {
+    "title": "Spring Book Fair",
+    "description": "",
+    "location": "",
+    "start": "2027-03-17",
+    "end": "2027-03-17",
+    "allDay": true,
+    "uid": "1017-2027-03-17"
+  },
+  {
     "title": "Readathon",
     "description": "",
     "location": "",
@@ -756,6 +783,15 @@
     "uid": "934-2027-03-17"
   },
   {
+    "title": "Spring Book Fair",
+    "description": "",
+    "location": "",
+    "start": "2027-03-18",
+    "end": "2027-03-18",
+    "allDay": true,
+    "uid": "1017-2027-03-18"
+  },
+  {
     "title": "Readathon",
     "description": "",
     "location": "",
@@ -763,6 +799,15 @@
     "end": "2027-03-19T04:59:00Z",
     "allDay": false,
     "uid": "934-2027-03-18"
+  },
+  {
+    "title": "Spring Book Fair",
+    "description": "",
+    "location": "",
+    "start": "2027-03-19",
+    "end": "2027-03-19",
+    "allDay": true,
+    "uid": "1017-2027-03-19"
   },
   {
     "title": "Readathon",
