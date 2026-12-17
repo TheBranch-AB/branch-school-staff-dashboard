@@ -576,6 +576,51 @@
     "uid": "927-2027-02-15"
   },
   {
+    "title": "Auction",
+    "description": "",
+    "location": "",
+    "start": "2027-02-16T20:00:00Z",
+    "end": "2027-02-17T02:00:00Z",
+    "allDay": false,
+    "uid": "1019-2027-02-16"
+  },
+  {
+    "title": "Auction",
+    "description": "",
+    "location": "",
+    "start": "2027-02-17T20:00:00Z",
+    "end": "2027-02-18T02:00:00Z",
+    "allDay": false,
+    "uid": "1019-2027-02-17"
+  },
+  {
+    "title": "Auction",
+    "description": "",
+    "location": "",
+    "start": "2027-02-18T20:00:00Z",
+    "end": "2027-02-19T02:00:00Z",
+    "allDay": false,
+    "uid": "1019-2027-02-18"
+  },
+  {
+    "title": "Auction",
+    "description": "",
+    "location": "",
+    "start": "2027-02-19T20:00:00Z",
+    "end": "2027-02-20T02:00:00Z",
+    "allDay": false,
+    "uid": "1019-2027-02-19"
+  },
+  {
+    "title": "Auction",
+    "description": "",
+    "location": "",
+    "start": "2027-02-20T20:00:00Z",
+    "end": "2027-02-21T02:00:00Z",
+    "allDay": false,
+    "uid": "1019-2027-02-20"
+  },
+  {
     "title": "International Festival",
     "description": "",
     "location": "",
@@ -583,15 +628,6 @@
     "end": "2027-02-20T22:00:00Z",
     "allDay": false,
     "uid": "928-2027-02-20"
-  },
-  {
-    "title": "Spring Book Fair",
-    "description": "",
-    "location": "",
-    "start": "2027-02-22",
-    "end": "2027-02-22",
-    "allDay": true,
-    "uid": "964-2027-02-22"
   },
   {
     "title": "End 2026-2027 - Trimester 2",
@@ -603,15 +639,6 @@
     "uid": "End2-289-2027-02-23"
   },
   {
-    "title": "Spring Book Fair",
-    "description": "",
-    "location": "",
-    "start": "2027-02-23",
-    "end": "2027-02-23",
-    "allDay": true,
-    "uid": "964-2027-02-23"
-  },
-  {
     "title": "Begin 2026-2027 - Trimester 3",
     "description": "",
     "location": "",
@@ -619,33 +646,6 @@
     "end": "2027-02-25",
     "allDay": true,
     "uid": "Begin3-289-2027-02-24"
-  },
-  {
-    "title": "Spring Book Fair",
-    "description": "",
-    "location": "",
-    "start": "2027-02-24",
-    "end": "2027-02-24",
-    "allDay": true,
-    "uid": "964-2027-02-24"
-  },
-  {
-    "title": "Spring Book Fair",
-    "description": "",
-    "location": "",
-    "start": "2027-02-25",
-    "end": "2027-02-25",
-    "allDay": true,
-    "uid": "964-2027-02-25"
-  },
-  {
-    "title": "Spring Book Fair",
-    "description": "",
-    "location": "",
-    "start": "2027-02-26",
-    "end": "2027-02-26",
-    "allDay": true,
-    "uid": "964-2027-02-26"
   },
   {
     "title": "Geaux Texan Day -  Early dismissal",
